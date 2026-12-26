@@ -1,0 +1,10 @@
+{
+  "best_model": "RandomForest",
+  "best_params": {
+    "model__n_estimators": 200,
+    "model__min_samples_leaf": 1,
+    "model__max_depth": null,
+    "model__class_weight": null
+  },
+  "threshold": 0.1
+}
